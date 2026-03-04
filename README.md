@@ -1,2 +1,2 @@
 # Wupperverband-W-MLflow
-Wupperverband: Workshop on ML and MLFlow, Berlin 02.2026
+Wupperverband: Workshop on ML and MLFlow, Berlin, Feb. and Mar. 2026
